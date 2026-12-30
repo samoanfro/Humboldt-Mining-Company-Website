@@ -654,12 +654,31 @@ footer p { font-size: 13px; color: var(--bone-3); }
   nav ul li:last-child a { border-bottom: none; }
   .nav-cta { margin: 12px 32px; text-align: center; padding: 14px 18px !important; }
 }
+/* Photo-less corporate heroes. Existing site photography showed
+   specific workings, specimens, or sample locations and is not used. */
+.home-hero.no-photo,
+.page-hero.no-photo {
+  background:
+    radial-gradient(ellipse at 70% 30%, rgba(201,165,90,0.08) 0%, transparent 55%),
+    linear-gradient(135deg, #0a0b0c 0%, #131517 100%);
+}
+.kpi-grid.kpi-grid-3 { grid-template-columns: repeat(3, 1fr); }
+.highlights-grid.text-only .highlight-body { min-height: 220px; }
+
+@media (max-width: 1000px) {
+  .kpi-grid.kpi-grid-3 { grid-template-columns: 1fr; }
+  .kpi-grid.kpi-grid-3 .kpi { border-right: none; }
+  .kpi-grid.kpi-grid-3 .kpi:nth-last-child(-n+3) { border-bottom: 1px solid var(--steel); }
+  .kpi-grid.kpi-grid-3 .kpi:last-child { border-bottom: none; }
+}
+
 @media (max-width: 600px) {
   .utility-bar-inner { padding: 8px 20px; font-size: 10px; }
   .nav-inner { padding: 14px 20px; }
   .container { padding: 0 20px; }
   .home-hero-inner { padding: 40px 20px; }
   .kpi-grid { grid-template-columns: 1fr 1fr; padding: 0 20px; }
+  .kpi-grid.kpi-grid-3 { grid-template-columns: 1fr; }
   .kpi:nth-child(2n) { border-right: none; }
   .doc-grid { grid-template-columns: 1fr; }
   .form-grid { grid-template-columns: 1fr; }
